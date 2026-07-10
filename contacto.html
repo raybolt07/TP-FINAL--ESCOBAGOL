@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Escobagol</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Menú de Navegación (Mismo nombre corregido: home.html) -->
+    <nav class="navbar">
+        <div class="nav-logo">
+            <a href="home.html">Escobagol</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="home.html">Inicio</a></li>
+            <li><a href="juego.html">El Juego</a></li>
+            <li><a href="contacto.html" class="active">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenedor Principal de Contacto -->
+    <main class="container-contacto">
+        
+        <!-- Formulario de Contacto Obligatorio -->
+        <section class="seccion-formulario">
+            <h1>Ponete en Contacto</h1>
+            <p>¿Tenés dudas con el reglamento, querés aportar ideas o sumarte al equipo de desarrollo? Dejanos tu mensaje.</p>
+            
+            <!-- Ponemos un ID para atraparlo fácil con JS después -->
+            <form id="form-contacto" class="formulario">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" placeholder="nombre@correo.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Tu Mensaje o Sugerencia:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribí acá tu consulta futbolera..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+            </form>
+
+            <div id="mensaje-exito" class="alerta-exito">
+                <h3>¡Mensaje enviado con éxito!</h3>
+                <p>Tu consulta ya entró a la cancha. Nos ponemos en contacto con vos al toque.</p>
+            </div>
+        </section>
+
+        <!-- Redes Sociales y Comunicación Adicional -->
+        <section class="seccion-redes">
+            <h2>Comunidad y Canales Oficiales</h2>
+            <p>Seguinos para no perderte los próximos torneos, novedades del mazo y transmisiones en vivo:</p>
+            
+            <div class="redes-links">
+                <a href="https://twitch.tv/raybolt07" target="_blank" class="red-item twitch"> Twitch Oficial</a>
+                <a href="https://youtube.com" target="_blank" class="red-item youtube">YouTube</a>
+                <a href="https://tiktok.com" target="_blank" class="red-item tiktok">TikTok</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Escobagol - Trabajo Final de Diseño Web</p>
+    </footer>
+
+    <!-- Conectamos el archivo de JavaScript que maneja el envío -->
+    <script src="script.js"></script>
+
+</body>
+</html>
